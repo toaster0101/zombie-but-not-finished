@@ -1,0 +1,19 @@
+<html>
+    <head>
+        <title>zombie</title>
+        <script src="https://aframe.io/releases/1.3.0/aframe.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/gh/donmccurdy/aframe-extras@v6.1.1/dist/aframe-extras.min.js"></script>
+    </head>
+    <body>
+        <a-scene>
+            <a-assets>
+                <a-asset-item id="z1" src="zombie-20250815T153418Z-1-001/zombie/scene.gltf"></a-asset-item>
+                <a-asset-item id="zb" src="zombie_bust-20250815T153317Z-1-001/zombie_bust/scene.gltf"></a-asset-item>
+                <a-asset-item id="re" src="radiation_environment-20250815T153314Z-1-001/radiation_environment/scene.gltf"></a-asset-item>
+            </a-assets>
+            <a-entity gltf-model="#re" animation-mixer></a-entity>
+            <a-entity gltf-model="#zb" scale="0.44 0.44 0.44" position="0.28 0 -28.86"></a-entity>
+            <a-entity gltf-model="#z1" animation-mixer></a-entity>
+        </a-scene>
+    </body>
+</html>
